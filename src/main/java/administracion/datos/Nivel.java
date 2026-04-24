@@ -2,6 +2,7 @@ package administracion.datos;
 
 public enum Nivel {
     Facil,
-    Intermedio,
-    Dificil;
+    Medio,
+    Dificil,
+    Extremo;
 }
